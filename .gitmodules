@@ -1,0 +1,3 @@
+[submodule "cpp/vendors/vcpkg"]
+	path = cpp/vendors/vcpkg
+	url = git@github.com-work:microsoft/vcpkg.git

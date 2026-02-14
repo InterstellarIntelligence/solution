@@ -1,0 +1,110 @@
+{
+  "universes": [
+    {
+      "id": 0,
+      "name": "Universe A",
+      "bounds": {
+        "min": [0.0, 0.0],
+        "max": [50.0, 50.0]
+      },
+      "bodies": [
+        {
+          "id": 10,
+          "name": "Sun",
+          "radius": 6.0,
+          "mass": 1.0e8,
+          "trajectory": {
+            "type": "stationary",
+            "position": [25.0, 25.0]
+          }
+        },
+        {
+          "id": 11,
+          "name": "Planet X",
+          "radius": 2.0,
+          "mass": 1.0e6,
+          "trajectory": {
+            "type": "elliptical",
+            "semi_major_axis": 11.0,
+            "semi_minor_axis": 11.0,
+            "angular_velocity": 1.0471975512,
+            "phase": 0.0,
+            "rotation": 0.0,
+            "center": [25.0, 25.0]
+          }
+        },
+        {
+          "id": 12,
+          "name": "Planet Y",
+          "radius": 2.0,
+          "mass": 1.0e6,
+          "trajectory": {
+            "type": "elliptical",
+            "semi_major_axis": 19.0,
+            "semi_minor_axis": 19.0,
+            "angular_velocity": -0.785398163397,
+            "phase": 1.57079632679,
+            "rotation": 0.0,
+            "center": [25.0, 25.0]
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 100,
+          "name": "Universe Shard A1",
+          "position": [36.0, 25.0]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Universe B",
+      "bounds": {
+        "min": [0.0, 0.0],
+        "max": [50.0, 50.0]
+      },
+      "bodies": [
+        {
+          "id": 20,
+          "name": "Erevos-901",
+          "radius": 3.0,
+          "mass": 1.0e8,
+          "trajectory": {
+            "type": "stationary",
+            "position": [25.0, 25.0]
+          }
+        },
+        {
+          "id": 21,
+          "name": "Keryn-4",
+          "radius": 2.0,
+          "mass": 1.0e6,
+          "trajectory": {
+            "type": "elliptical",
+            "semi_major_axis": 11.0,
+            "semi_minor_axis": 11.0,
+            "angular_velocity": 0.52359877559,
+            "phase": 0,
+            "rotation": 0.0,
+            "center": [25.0, 25.0]
+          }
+        }
+      ],
+      "artifacts": []
+    }
+  ],
+  "wormholes": [
+    {
+      "id": 500,
+      "name": "Universe Link",
+      "uniA": 0,
+      "uniB": 1,
+      "A": [31.5, 25.0],
+      "B": [36.0, 37.0],
+      "t_open": 0.0,
+      "t_close": 4.0,
+      "radius": 0.5
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "action_space": [
+    { "type": "Thrust", "params": [{ "size": 100 }, { "size": 100 }] }
+  ],
+  "test_cases": [
+    { "action": { "type": "Thrust", "params": [0, 0] }, "expected_id": 0 },
+    { "action": { "type": "Thrust", "params": [50, 0] }, "expected_id": 50 },
+    { "action": { "type": "Thrust", "params": [0, 1] }, "expected_id": 100 },
+    { "action": { "type": "Thrust", "params": [50, 50] }, "expected_id": 5050 },
+    { "action": { "type": "Thrust", "params": [99, 99] }, "expected_id": 9999 }
+  ]
+}

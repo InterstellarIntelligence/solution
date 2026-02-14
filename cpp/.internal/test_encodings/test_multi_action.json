@@ -1,0 +1,12 @@
+{
+  "action_space": [
+    { "type": "Wait", "params": [] },
+    { "type": "Thrust", "params": [{ "size": 3 }] }
+  ],
+  "test_cases": [
+    { "action": { "type": "Wait", "params": [] }, "expected_id": 0 },
+    { "action": { "type": "Thrust", "params": [0] }, "expected_id": 1 },
+    { "action": { "type": "Thrust", "params": [1] }, "expected_id": 2 },
+    { "action": { "type": "Thrust", "params": [2] }, "expected_id": 3 }
+  ]
+}

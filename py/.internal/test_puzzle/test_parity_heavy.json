@@ -1,0 +1,41 @@
+{
+  "crystals": ["E1", "E2", "E3", "O1", "O2"],
+  "domain": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0],
+  "constraints": [
+    {
+      "type": "AllDifferent",
+      "crystals": ["E1", "E2", "E3", "O1", "O2"]
+    },
+    {
+      "type": "Parity",
+      "c": "E1",
+      "is_even": true
+    },
+    {
+      "type": "Parity",
+      "c": "E2",
+      "is_even": true
+    },
+    {
+      "type": "Parity",
+      "c": "E3",
+      "is_even": true
+    },
+    {
+      "type": "Parity",
+      "c": "O1",
+      "is_even": false
+    },
+    {
+      "type": "Parity",
+      "c": "O2",
+      "is_even": false
+    },
+    {
+      "type": "Greater",
+      "a": "E1",
+      "b": "O1"
+    }
+  ],
+  "expected_solution": true
+}

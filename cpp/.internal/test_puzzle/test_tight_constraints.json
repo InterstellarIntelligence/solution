@@ -1,0 +1,31 @@
+{
+  "crystals": ["M1", "M2", "M3", "M4"],
+  "domain": [1.0, 2.0, 3.0, 4.0, 5.0],
+  "constraints": [
+    {
+      "type": "AllDifferent",
+      "crystals": ["M1", "M2", "M3", "M4"]
+    },
+    {
+      "type": "Greater",
+      "a": "M1",
+      "b": "M2"
+    },
+    {
+      "type": "Greater",
+      "a": "M2",
+      "b": "M3"
+    },
+    {
+      "type": "Greater",
+      "a": "M3",
+      "b": "M4"
+    },
+    {
+      "type": "Greater",
+      "a": "M4",
+      "b": "M1"
+    }
+  ],
+  "expected_solution": false
+}

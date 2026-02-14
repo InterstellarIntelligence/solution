@@ -1,0 +1,26 @@
+{
+  "crystals": ["A", "B", "C", "D"],
+  "domain": [1.0, 2.0, 3.0, 4.0],
+  "constraints": [
+    {
+      "type": "AllDifferent",
+      "crystals": ["A", "B", "C", "D"]
+    },
+    {
+      "type": "Adjacent",
+      "a": "A",
+      "b": "B"
+    },
+    {
+      "type": "Adjacent",
+      "a": "B",
+      "b": "C"
+    },
+    {
+      "type": "Adjacent",
+      "a": "C",
+      "b": "D"
+    }
+  ],
+  "expected_solution": true
+}

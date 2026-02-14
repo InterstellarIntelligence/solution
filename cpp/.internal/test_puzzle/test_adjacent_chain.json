@@ -1,0 +1,36 @@
+{
+  "crystals": ["X1", "X2", "X3", "X4", "X5", "X6"],
+  "domain": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0],
+  "constraints": [
+    {
+      "type": "AllDifferent",
+      "crystals": ["X1", "X2", "X3", "X4", "X5", "X6"]
+    },
+    {
+      "type": "Adjacent",
+      "a": "X1",
+      "b": "X2"
+    },
+    {
+      "type": "Adjacent",
+      "a": "X2",
+      "b": "X3"
+    },
+    {
+      "type": "Adjacent",
+      "a": "X3",
+      "b": "X4"
+    },
+    {
+      "type": "Adjacent",
+      "a": "X4",
+      "b": "X5"
+    },
+    {
+      "type": "Adjacent",
+      "a": "X5",
+      "b": "X6"
+    }
+  ],
+  "expected_solution": true
+}

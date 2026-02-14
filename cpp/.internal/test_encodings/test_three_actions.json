@@ -1,0 +1,14 @@
+{
+  "action_space": [
+    { "type": "Wait", "params": [] },
+    { "type": "Land", "params": [{ "size": 2 }] },
+    { "type": "Takeoff", "params": [{ "size": 3 }] }
+  ],
+  "test_cases": [
+    { "action": { "type": "Wait", "params": [] }, "expected_id": 0 },
+    { "action": { "type": "Land", "params": [0] }, "expected_id": 1 },
+    { "action": { "type": "Land", "params": [1] }, "expected_id": 2 },
+    { "action": { "type": "Takeoff", "params": [0] }, "expected_id": 3 },
+    { "action": { "type": "Takeoff", "params": [2] }, "expected_id": 5 }
+  ]
+}

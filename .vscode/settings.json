@@ -1,0 +1,6 @@
+{
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/.internal/build"
+    ],
+    "editor.fontFamily": "Rec Mono Semicasual"
+}

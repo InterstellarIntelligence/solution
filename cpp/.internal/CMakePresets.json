@@ -1,0 +1,85 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 16,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "default",
+      "displayName": "Default Config",
+      "description": "Default build configuration",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "toolchainFile": "${sourceDir}/../vendors/vcpkg/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "CMAKE_C_COMPILER": "clang-cl",
+        "CMAKE_CXX_COMPILER": "clang-cl"
+      }
+    },
+    {
+      "name": "debug",
+      "displayName": "Debug Config",
+      "description": "Debug build configuration",
+      "inherits": "default",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "release",
+      "displayName": "Release Config",
+      "description": "Release build configuration (same as default)",
+      "inherits": "default",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "encodings",
+      "displayName": "Encodings Target",
+      "description": "Configure for encodings target",
+      "inherits": "default"
+    },
+    {
+      "name": "puzzle",
+      "displayName": "Puzzle Target",
+      "description": "Configure for puzzle target",
+      "inherits": "default"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "default",
+      "displayName": "Default Build",
+      "configurePreset": "default"
+    },
+    {
+      "name": "release",
+      "displayName": "Release Build",
+      "configurePreset": "release"
+    },
+    {
+      "name": "encodings",
+      "displayName": "Build Encodings",
+      "configurePreset": "encodings",
+      "targets": ["encodings"]
+    },
+    {
+      "name": "puzzle",
+      "displayName": "Build Puzzle",
+      "configurePreset": "puzzle",
+      "targets": ["puzzle"]
+    },
+    {
+      "name": "agent",
+      "displayName": "Build Agent",
+      "configurePreset": "release",
+      "targets": ["agent"]
+
+    }
+  ]
+}

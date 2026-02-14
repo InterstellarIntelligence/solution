@@ -1,0 +1,17 @@
+{
+  "crystals": ["A", "B", "C", "D"],
+  "domain": [1.0, 5.0, 10.0],
+  "constraints": [
+    {
+      "type": "Equality",
+      "crystals": ["A", "B", "C"],
+      "value": 5.0
+    },
+    {
+      "type": "Greater",
+      "a": "D",
+      "b": "A"
+    }
+  ],
+  "expected_solution": true
+}

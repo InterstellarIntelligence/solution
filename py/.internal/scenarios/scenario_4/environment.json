@@ -1,0 +1,40 @@
+{
+  "initial_observation": {
+    "time": 0.0,
+    "current_universe_id": 0,
+    "spaceship": {
+      "mode": 1,
+      "x": 25.0,
+      "y": 25.0,
+      "vx": 0.0,
+      "vy": 0.0,
+      "planet_id": -1,
+      "fuel": 13.0
+    },
+    "mission": {
+      "artifacts_collected": [],
+      "planets_visited": []
+    },
+    "universes": [
+      {
+        "universe_id": 0,
+        "celestial_bodies": [
+          { "id": 10, "x": 30.0, "y": 25.0, "vx": 0.0, "vy": 0.0, "mass": 1.0e6, "radius": 2.0 }
+        ],
+        "artifacts": [
+          { "id": 100, "x": 23.0, "y": 25.0 }
+        ]
+      }
+    ],
+    "wormholes": []
+  },
+  "simulator": {
+    "spaceship": {
+      "id": 1000,
+      "name": "Mirror Hopper",
+      "dry_mass": 50.0,
+      "max_fuel": 13.0,
+      "exhaust_speed": 3000.0
+    }
+  }
+}

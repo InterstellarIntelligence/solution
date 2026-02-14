@@ -1,0 +1,11 @@
+{
+  "action_space": [
+    { "type": "Wait", "params": [] }
+  ],
+  "test_cases": [
+    {
+      "action": { "type": "Wait", "params": [] },
+      "expected_id": 0
+    }
+  ]
+}

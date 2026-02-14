@@ -1,0 +1,12 @@
+{
+  "action_space": [
+    { "type": "Wait", "params": [] },
+    { "type": "Land", "params": [] },
+    { "type": "Takeoff", "params": [] }
+  ],
+  "test_cases": [
+    { "action": { "type": "Wait", "params": [] }, "expected_id": 0 },
+    { "action": { "type": "Land", "params": [] }, "expected_id": 1 },
+    { "action": { "type": "Takeoff", "params": [] }, "expected_id": 2 }
+  ]
+}

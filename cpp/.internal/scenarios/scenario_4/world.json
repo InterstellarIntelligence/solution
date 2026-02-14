@@ -1,0 +1,33 @@
+{
+  "universes": [
+    {
+      "id": 0,
+      "name": "Universe A",
+      "bounds": {
+        "min": [0.0, 0.0],
+        "max": [50.0, 50.0]
+      },
+      "bodies": [
+        {
+          "id": 10,
+          "name": "Keryn-4",
+          "radius": 2.0,
+          "mass": 1.0e6,
+          "trajectory": {
+            "type": "stationary",
+            "position": [30.0, 25.0]
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 100,
+          "name": "Universe Shard A1",
+          "position": [23.0, 25.0]
+        }
+      ]
+    }
+  ],
+  "wormholes": [
+  ]
+}

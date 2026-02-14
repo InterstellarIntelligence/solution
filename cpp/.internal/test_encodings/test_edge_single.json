@@ -1,0 +1,8 @@
+{
+  "action_space": [
+    { "type": "Thrust", "params": [{ "size": 1 }] }
+  ],
+  "test_cases": [
+    { "action": { "type": "Thrust", "params": [0] }, "expected_id": 0 }
+  ]
+}

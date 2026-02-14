@@ -1,0 +1,32 @@
+{
+  "crystals": ["A", "B", "C"],
+  "domain": [1.0, 2.0, 3.0, 4.0, 5.0],
+  "constraints": [
+    {
+      "type": "Parity",
+      "c": "A",
+      "is_even": true
+    },
+    {
+      "type": "Parity",
+      "c": "B",
+      "is_even": false
+    },
+    {
+      "type": "Adjacent",
+      "a": "A",
+      "b": "B"
+    },
+    {
+      "type": "Greater",
+      "a": "C",
+      "b": "A"
+    },
+    {
+      "type": "Greater",
+      "a": "C",
+      "b": "B"
+    }
+  ],
+  "expected_solution": true
+}

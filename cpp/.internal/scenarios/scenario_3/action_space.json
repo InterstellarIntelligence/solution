@@ -1,0 +1,31 @@
+{
+  "tick_duration": 1.0,
+  "thrust": {
+    "angles": [0.0, 1.5707963267948966, 3.141592653589793, 4.71238898038469],
+    "magnitudes": [2.0, 4.0],
+    "details": {
+      "fuel_costs": [3.0, 5.0]
+    }
+  },
+  "wait": {},
+  "land": {
+    "landable_planets": [21],
+    "details": {
+      "max_distance": 3.0,
+      "max_velocity": 14.0,
+      "fuel_cost": 5.0
+    }
+  },
+  "takeoff": {
+    "details": {
+      "detach_diff": [0.0, 8.0],
+      "fuel_cost": 6.0
+    }
+  },
+  "collect": {
+    "collectibles": [100, 101, 102, 103, 104],
+    "details": {
+      "max_distance": 1.0
+    }
+  }
+}
