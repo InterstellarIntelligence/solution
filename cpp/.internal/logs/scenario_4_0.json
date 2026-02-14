@@ -1,0 +1,607 @@
+[
+{
+    "action": {
+        "p0": 1,
+        "p1": 0,
+        "p2": 0,
+        "type": 1
+    },
+    "initial_observation": {
+        "current_universe_id": 0,
+        "mission": {
+            "artifacts_collected": [],
+            "planets_visited": []
+        },
+        "spaceship": {
+            "fuel": 13.0,
+            "mode": 1,
+            "planet_id": -1,
+            "vx": 0.0,
+            "vy": 0.0,
+            "x": 25.0,
+            "y": 25.0
+        },
+        "time": 0.0,
+        "universes": [
+            {
+                "artifacts": [
+                    {
+                        "id": 100,
+                        "x": 23.0,
+                        "y": 25.0
+                    }
+                ],
+                "celestial_bodies": [
+                    {
+                        "id": 10,
+                        "mass": 1000000.0,
+                        "radius": 2.0,
+                        "vx": 0.0,
+                        "vy": 0.0,
+                        "x": 30.0,
+                        "y": 25.0
+                    }
+                ],
+                "universe_id": 0
+            }
+        ],
+        "wormholes": []
+    },
+    "step_result": {
+        "action_accepted": true,
+        "observation": {
+            "current_universe_id": 0,
+            "mission": {
+                "artifacts_collected": [],
+                "planets_visited": []
+            },
+            "spaceship": {
+                "fuel": 10.0,
+                "mode": 1,
+                "planet_id": -1,
+                "vx": -2.0,
+                "vy": 0.0,
+                "x": 23.0,
+                "y": 25.0
+            },
+            "time": 1.0,
+            "universes": [
+                {
+                    "artifacts": [
+                        {
+                            "id": 100,
+                            "x": 23.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "celestial_bodies": [
+                        {
+                            "id": 10,
+                            "mass": 1000000.0,
+                            "radius": 2.0,
+                            "vx": 0.0,
+                            "vy": 0.0,
+                            "x": 30.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "universe_id": 0
+                }
+            ],
+            "wormholes": []
+        },
+        "result": {
+            "phase": "thrusting"
+        },
+        "status": "ongoing"
+    },
+    "transaction_id": 0
+},
+{
+    "action": {
+        "p0": 0,
+        "p1": 0,
+        "p2": 0,
+        "type": 1
+    },
+    "initial_observation": {
+        "current_universe_id": 0,
+        "mission": {
+            "artifacts_collected": [],
+            "planets_visited": []
+        },
+        "spaceship": {
+            "fuel": 10.0,
+            "mode": 1,
+            "planet_id": -1,
+            "vx": -2.0,
+            "vy": 0.0,
+            "x": 23.0,
+            "y": 25.0
+        },
+        "time": 1.0,
+        "universes": [
+            {
+                "artifacts": [
+                    {
+                        "id": 100,
+                        "x": 23.0,
+                        "y": 25.0
+                    }
+                ],
+                "celestial_bodies": [
+                    {
+                        "id": 10,
+                        "mass": 1000000.0,
+                        "radius": 2.0,
+                        "vx": 0.0,
+                        "vy": 0.0,
+                        "x": 30.0,
+                        "y": 25.0
+                    }
+                ],
+                "universe_id": 0
+            }
+        ],
+        "wormholes": []
+    },
+    "step_result": {
+        "action_accepted": true,
+        "observation": {
+            "current_universe_id": 0,
+            "mission": {
+                "artifacts_collected": [],
+                "planets_visited": []
+            },
+            "spaceship": {
+                "fuel": 7.0,
+                "mode": 1,
+                "planet_id": -1,
+                "vx": 0.0,
+                "vy": 0.0,
+                "x": 23.0,
+                "y": 25.0
+            },
+            "time": 2.0,
+            "universes": [
+                {
+                    "artifacts": [
+                        {
+                            "id": 100,
+                            "x": 23.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "celestial_bodies": [
+                        {
+                            "id": 10,
+                            "mass": 1000000.0,
+                            "radius": 2.0,
+                            "vx": 0.0,
+                            "vy": 0.0,
+                            "x": 30.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "universe_id": 0
+                }
+            ],
+            "wormholes": []
+        },
+        "result": {
+            "phase": "thrusting"
+        },
+        "status": "ongoing"
+    },
+    "transaction_id": 1
+},
+{
+    "action": {
+        "p0": 0,
+        "p1": 0,
+        "p2": 0,
+        "type": 4
+    },
+    "initial_observation": {
+        "current_universe_id": 0,
+        "mission": {
+            "artifacts_collected": [],
+            "planets_visited": []
+        },
+        "spaceship": {
+            "fuel": 7.0,
+            "mode": 1,
+            "planet_id": -1,
+            "vx": 0.0,
+            "vy": 0.0,
+            "x": 23.0,
+            "y": 25.0
+        },
+        "time": 2.0,
+        "universes": [
+            {
+                "artifacts": [
+                    {
+                        "id": 100,
+                        "x": 23.0,
+                        "y": 25.0
+                    }
+                ],
+                "celestial_bodies": [
+                    {
+                        "id": 10,
+                        "mass": 1000000.0,
+                        "radius": 2.0,
+                        "vx": 0.0,
+                        "vy": 0.0,
+                        "x": 30.0,
+                        "y": 25.0
+                    }
+                ],
+                "universe_id": 0
+            }
+        ],
+        "wormholes": []
+    },
+    "step_result": {
+        "action_accepted": true,
+        "observation": {
+            "current_universe_id": 0,
+            "mission": {
+                "artifacts_collected": [
+                    100
+                ],
+                "planets_visited": []
+            },
+            "spaceship": {
+                "fuel": 7.0,
+                "mode": 1,
+                "planet_id": -1,
+                "vx": 0.0,
+                "vy": 0.0,
+                "x": 23.0,
+                "y": 25.0
+            },
+            "time": 3.0,
+            "universes": [
+                {
+                    "artifacts": [
+                        {
+                            "id": 100,
+                            "x": 23.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "celestial_bodies": [
+                        {
+                            "id": 10,
+                            "mass": 1000000.0,
+                            "radius": 2.0,
+                            "vx": 0.0,
+                            "vy": 0.0,
+                            "x": 30.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "universe_id": 0
+                }
+            ],
+            "wormholes": []
+        },
+        "result": {
+            "phase": "free_flight"
+        },
+        "status": "ongoing"
+    },
+    "transaction_id": 2
+},
+{
+    "action": {
+        "p0": 0,
+        "p1": 0,
+        "p2": 0,
+        "type": 1
+    },
+    "initial_observation": {
+        "current_universe_id": 0,
+        "mission": {
+            "artifacts_collected": [
+                100
+            ],
+            "planets_visited": []
+        },
+        "spaceship": {
+            "fuel": 7.0,
+            "mode": 1,
+            "planet_id": -1,
+            "vx": 0.0,
+            "vy": 0.0,
+            "x": 23.0,
+            "y": 25.0
+        },
+        "time": 3.0,
+        "universes": [
+            {
+                "artifacts": [
+                    {
+                        "id": 100,
+                        "x": 23.0,
+                        "y": 25.0
+                    }
+                ],
+                "celestial_bodies": [
+                    {
+                        "id": 10,
+                        "mass": 1000000.0,
+                        "radius": 2.0,
+                        "vx": 0.0,
+                        "vy": 0.0,
+                        "x": 30.0,
+                        "y": 25.0
+                    }
+                ],
+                "universe_id": 0
+            }
+        ],
+        "wormholes": []
+    },
+    "step_result": {
+        "action_accepted": true,
+        "observation": {
+            "current_universe_id": 0,
+            "mission": {
+                "artifacts_collected": [
+                    100
+                ],
+                "planets_visited": []
+            },
+            "spaceship": {
+                "fuel": 4.0,
+                "mode": 1,
+                "planet_id": -1,
+                "vx": 2.0,
+                "vy": 0.0,
+                "x": 25.0,
+                "y": 25.0
+            },
+            "time": 4.0,
+            "universes": [
+                {
+                    "artifacts": [
+                        {
+                            "id": 100,
+                            "x": 23.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "celestial_bodies": [
+                        {
+                            "id": 10,
+                            "mass": 1000000.0,
+                            "radius": 2.0,
+                            "vx": 0.0,
+                            "vy": 0.0,
+                            "x": 30.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "universe_id": 0
+                }
+            ],
+            "wormholes": []
+        },
+        "result": {
+            "phase": "thrusting"
+        },
+        "status": "ongoing"
+    },
+    "transaction_id": 3
+},
+{
+    "action": {
+        "p0": 0,
+        "p1": 0,
+        "p2": 0,
+        "type": 0
+    },
+    "initial_observation": {
+        "current_universe_id": 0,
+        "mission": {
+            "artifacts_collected": [
+                100
+            ],
+            "planets_visited": []
+        },
+        "spaceship": {
+            "fuel": 4.0,
+            "mode": 1,
+            "planet_id": -1,
+            "vx": 2.0,
+            "vy": 0.0,
+            "x": 25.0,
+            "y": 25.0
+        },
+        "time": 4.0,
+        "universes": [
+            {
+                "artifacts": [
+                    {
+                        "id": 100,
+                        "x": 23.0,
+                        "y": 25.0
+                    }
+                ],
+                "celestial_bodies": [
+                    {
+                        "id": 10,
+                        "mass": 1000000.0,
+                        "radius": 2.0,
+                        "vx": 0.0,
+                        "vy": 0.0,
+                        "x": 30.0,
+                        "y": 25.0
+                    }
+                ],
+                "universe_id": 0
+            }
+        ],
+        "wormholes": []
+    },
+    "step_result": {
+        "action_accepted": true,
+        "observation": {
+            "current_universe_id": 0,
+            "mission": {
+                "artifacts_collected": [
+                    100
+                ],
+                "planets_visited": []
+            },
+            "spaceship": {
+                "fuel": 4.0,
+                "mode": 1,
+                "planet_id": -1,
+                "vx": 2.0,
+                "vy": 0.0,
+                "x": 27.0,
+                "y": 25.0
+            },
+            "time": 5.0,
+            "universes": [
+                {
+                    "artifacts": [
+                        {
+                            "id": 100,
+                            "x": 23.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "celestial_bodies": [
+                        {
+                            "id": 10,
+                            "mass": 1000000.0,
+                            "radius": 2.0,
+                            "vx": 0.0,
+                            "vy": 0.0,
+                            "x": 30.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "universe_id": 0
+                }
+            ],
+            "wormholes": []
+        },
+        "result": {
+            "phase": "free_flight"
+        },
+        "status": "ongoing"
+    },
+    "transaction_id": 4
+},
+{
+    "action": {
+        "p0": 0,
+        "p1": 0,
+        "p2": 0,
+        "type": 2
+    },
+    "initial_observation": {
+        "current_universe_id": 0,
+        "mission": {
+            "artifacts_collected": [
+                100
+            ],
+            "planets_visited": []
+        },
+        "spaceship": {
+            "fuel": 4.0,
+            "mode": 1,
+            "planet_id": -1,
+            "vx": 2.0,
+            "vy": 0.0,
+            "x": 27.0,
+            "y": 25.0
+        },
+        "time": 5.0,
+        "universes": [
+            {
+                "artifacts": [
+                    {
+                        "id": 100,
+                        "x": 23.0,
+                        "y": 25.0
+                    }
+                ],
+                "celestial_bodies": [
+                    {
+                        "id": 10,
+                        "mass": 1000000.0,
+                        "radius": 2.0,
+                        "vx": 0.0,
+                        "vy": 0.0,
+                        "x": 30.0,
+                        "y": 25.0
+                    }
+                ],
+                "universe_id": 0
+            }
+        ],
+        "wormholes": []
+    },
+    "step_result": {
+        "action_accepted": true,
+        "end_reason": "success",
+        "observation": {
+            "current_universe_id": 0,
+            "mission": {
+                "artifacts_collected": [
+                    100
+                ],
+                "planets_visited": [
+                    10
+                ]
+            },
+            "spaceship": {
+                "fuel": 0.0,
+                "mode": 2,
+                "planet_id": 10,
+                "vx": 0.0,
+                "vy": 0.0,
+                "x": 30.0,
+                "y": 25.0
+            },
+            "time": 6.0,
+            "universes": [
+                {
+                    "artifacts": [
+                        {
+                            "id": 100,
+                            "x": 23.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "celestial_bodies": [
+                        {
+                            "id": 10,
+                            "mass": 1000000.0,
+                            "radius": 2.0,
+                            "vx": 0.0,
+                            "vy": 0.0,
+                            "x": 30.0,
+                            "y": 25.0
+                        }
+                    ],
+                    "universe_id": 0
+                }
+            ],
+            "wormholes": []
+        },
+        "result": {
+            "phase": "landing"
+        },
+        "status": "success"
+    },
+    "transaction_id": 5
+}
+]
