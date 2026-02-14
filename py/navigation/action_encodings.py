@@ -60,40 +60,69 @@ class Action:
 # IMPLEMENT THE FUNCTIONS BELOW
 # ----------------------------------------------------------------
 
-def encode_action(act: Action, space: ActionSpace) -> int:
-    """Encode action to unique integer.
+def size(descr: ActionDescrypter) -> int:
+    """Calculate the number of distinct actions for a given descriptor."""
+    total = 1
+    for param in descr.params:
+        total *= param.size
+    return total
+
+def encode(act: Action, descr: ActionDescrypter) -> int:
+    """Encode an action instance to a unique integer code based on its descriptor."""
+    x = 0
     
-    Pre:
-        act.type ∈ {d.type | d ∈ space.actions}
-        act.params[i] ∈ [0, d.params[i].size) where d is act's descriptor
-    
-    Post:
-        Returns unique code ∈ [0, N) where N = Σ ∏ d.params[j].size
-        Bijective mapping: distinct actions → distinct codes
-    
-    Args:
-        act: The action to encode (guaranteed valid)
-        space: The action space specification
+    n = len(descr.params)
+    for j in range(n - 1, -1, -1):
+        x = x * descr.params[j].size + act.params[j]
         
-    Returns:
-        Unique integer encoding of the action
-    """
+    return x
+
+def decode(x: int, descr: ActionDescrypter) -> Action:
+    """Decode an integer code back to an action instance based on its descriptor."""
+    params = []
+    
+    n = len(descr.params)
+    for j in range(n):
+        params.append(x % descr.params[j].size)
+        x //= descr.params[j].size
+    
+    return Action(descr.type, params)
+
+def off(i: int, space: ActionSpace) -> int:
+    """Calculate the offset for the i-th action type in the action space."""
+    offset = 0
+    for j in range(i):
+        offset += size(space.actions[j])
+    return offset
+
+def locate(act_or_code: Action | int, space: ActionSpace) -> int:
+    """Locate the index of the descriptor"""
+    if isinstance(act_or_code, Action):
+        act: Action = act_or_code
+        for i, descr in enumerate(space.actions):
+            if act.type == descr.type: return i
+    else:
+        code: int = act_or_code
+        offset = 0
+        for i, descr in enumerate(space.actions):
+            act_size = size(descr)
+            if code < offset + act_size:
+                return i
+            offset += act_size
+            
+    return -1  # fallback, should not occur if input is valid
+
+def encode_action(act: Action, space: ActionSpace) -> int:
+    """Encode action to unique integer."""
+    i = locate(act, space)
+    descr = space.actions[i]
+    
+    return off(i, space) + encode(act, descr)
 
 
 def decode_action(code: int, space: ActionSpace) -> Action:
-    """Decode integer to action via inverse of encode_action.
+    """Decode integer to action via inverse of encode_action."""
+    i = locate(code, space)
+    descr = space.actions[i]
     
-    Pre:
-        code ∈ [0, N) where N = Σ ∏ d.params[j].size for d ∈ space.actions
-    
-    Post:
-        Returns Action a such that encode_action(a, space) = code
-        Inverse mapping: code → unique action
-    
-    Args:
-        code: The encoded action code (guaranteed valid)
-        space: The action space specification
-        
-    Returns:
-        The decoded Action object
-    """
+    return decode(code - off(i, space), descr)

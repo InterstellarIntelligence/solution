@@ -1,5 +1,7 @@
 #pragma once
 
+#include <array>
+#include <unordered_map>
 #include "include/mission.hpp"
 #include "include/observation.hpp"
 #include "include/action_space.hpp"
@@ -7,22 +9,46 @@
 
 namespace nav {
 
+    struct ArtifactMapper; // forward declaration
+
+    struct S {
+        i32 u; 
+        std::array<f64, 2> x;
+        std::array<f64, 2> v;
+        f64 f;
+        f64 t;
+        u64 A;
+        bool l;
+
+        bool operator==(const S& other) const;
+        size_t hash() const;
+        
+        static S construct(
+            const Observation& obs,
+            const ArtifactMapper& mapper,
+            const Mission& mission
+        );
+    };
+
+    struct Hasher { size_t operator()(const S& s) const { return s.hash(); } };
+
+    struct ArtifactMapper {
+        std::unordered_map<i32, u32> id_to_bit;
+        std::vector<i32> bit_to_id;
+
+        static ArtifactMapper build(const std::vector<i32>& artifact_ids);
+
+        u64 map(i32 id) const;
+        u64 map(const std::vector<i32>& ids) const;
+    };
+
+    using LookupTable = std::unordered_map<S, Action, Hasher>;
+
     class Agent {
     public:
         Agent() = default;
         virtual ~Agent() = default;
 
-        /**
-         * Initializes the agent for a new episode.
-         *
-         * Called once at the start of each episode with the mission specification,
-         * action space, initial observation, and dry-run service.
-         *
-         * @param mission The mission specification (objectives).
-         * @param action_space Description of all available actions.
-         * @param init_obs The initial observation at time step 0.
-         * @param dryrun Service for testing actions without affecting the episode.
-         */
         void init_episode(
             const Mission& mission,
             const ActionSpace& action_space,
@@ -30,15 +56,6 @@ namespace nav {
             const DryRunService& dryrun
         );
 
-        /**
-         * @brief Decide on an action given the current observation.
-         *
-         * Called once per environment step. Must return an action within the
-         * per-step time limit (e.g., 180ms by default, including any dry-run calls).
-         *
-         * @param obs The current observation of the environment.
-         * @return The action to take this step.
-         */
         Action act(
             const Observation& obs
         );
@@ -48,7 +65,9 @@ namespace nav {
         const DryRunService* dryrun_ = nullptr;
         const ActionSpace* action_space_ = nullptr;
 
-        // You can add private members and helper functions as needed
+        ArtifactMapper artifact_mapping;
+
+        LookupTable lookup;
     };
 
 }

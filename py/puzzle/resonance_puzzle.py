@@ -139,9 +139,27 @@ class Puzzle:
 # IMPLEMENT THE FUNCTION BELOW
 # --------------------------------------------
 
+def backtrack(A: Assignment, puzzle: Puzzle) -> Optional[Assignment]:
+    """Backtracking search algorithm."""
+    if puzzle.is_complete(A):
+        return A
+
+    unassigned = [c for c in puzzle.crystals if c not in A]
+    c = unassigned[0]
+
+    for value in puzzle.domain:
+        A[c] = value
+        
+        if puzzle.is_consistent(A):
+            result = backtrack(A, puzzle)
+            if result is not None: return result
+            
+        del A[c]
+        
+    return None
+
 def solve_puzzle(puzzle: Puzzle) -> Optional[Assignment]:
     """
     Solver function.
     """
-    # TODO: Implement this function
-    return None  
+    return backtrack({}, puzzle)
